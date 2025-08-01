@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    a{
+        text-decoration: none;
+    }
+    body{
+        text-align: center;
+    }
+    .header{
+        width: 100vw;
+        min-height: 100vh;
+        background: url(img/image.png)center/cover no-repeat fixed;
+        text-align: center;  
+        color: whitesmoke;
+        display: flex;
+        flex-direction: column;
+        text-shadow: 2px 4px 3px white;
+    }
+    .header:hover{
+        transform: scale(1.02);
+        transition: transform 0.5s ease;
+        background-color: lavender;
+        color: darkcyan;
+        transition: all 0.5s ease;
+    }
+    .heading{
+        position: absolute;
+        top: 200px;
+        left: 20px;
+    }
+    .heading a{
+        display: block;
+        color: blanchedalmond;
+        margin: 5px 0;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 20px;
+    }
+    .img{
+        position: absolute;
+        top: 150px;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        }
+    .hover{
+        width: 250px;
+        height: auto;
+        transition: transform 0.3s ease;
+    }
+    .hover:hover{
+        transform: scale(1.1) ;
+    }
+    p{
+        color: aliceblue;
+        font-size: 22px;
+    }
+    p1{
+        color: black;
+    }
+    h1{
+        color: white;
+        padding: 20px;
+        border: 10px
+    }
+    .one{
+        width: 100vw;
+        min-height: 100vh;
+        background: linear-gradient(darkcyan, gray);
+        text-align: center;
+        align-items:center ;  
+        color: black;
+        text-shadow: 2px 4px 3px gray;
+    }
+    
+    img:hover{
+        width: 250px;
+        height: auto;
+        transition: transform 0.3s ease;
+    }
+    .two{
+        width: 100vw;
+        min-height: 100vh;
+        background: linear-gradient(orangered, yellow);
+        text-align: center;  
+        align-items: center;
+        color: black;
+        display: flex;
+        flex-direction: column;
+        /* text-shadow: 2px 4px 3px black; */
+    }
+    #categories:hover{
+        transform: scale(1.02);
+        transition: transform 0.5s ease;
+        background-color: lavender;
+        transition: all 0.5s ease;
+    }
+    .three{
+        width: 100vw;
+        min-height: 100vh;
+        background: url(img1.webp)center/cover no-repeat fixed;
+        text-align: center;  
+        align-items: center;
+        color: whitesmoke;
+        display: flex;
+        flex-direction: column;
+    }
+    .three:hover{
+        transform: scale(1.02);
+        transition: transform 0.5s ease;
+        background-color: lavender;
+        transition: all 0.5s ease;
+    }
+    fieldset{
+        width: 80%;
+        min-height: 100px;
+        background-size:cover ;
+        background: linear-gradient(purple, skyblue);
+        text-align: center;  
+        align-items: center;
+        color: whitesmoke;
+        display: block;
+        flex-direction: column;
+        margin: auto;
+        border-radius: 20px;
+    }
+    fieldset:hover{
+         transform: scale(1.02);
+        transition: transform 0.5s ease;
+        background-color: lavender;
+        transition: all 0.5s ease;
+    }
+    
+   .contact{
+        width: 100vw;
+        min-height: 50vh;
+        background: linear-gradient(black, darkgray);
+        text-align: center;  
+        align-items: center;
+        color: whitesmoke;
+        display: block;
+        flex-direction: column;
+   }
+   .contact:hover{
+    transform: scale(1.02);
+        transition: transform 0.5s ease;
+        background-color: lavender;
+        transition: all 0.5s ease;
+   }
+   button{
+    border-radius: 30px;
+   }
+   button:hover {
+    background-color: lavender;
+   }
+   input:hover{
+    background-color: plum;
+   }
+   input:focus{
+    background-color: lavender;
+   }
+   @media screen and (max-width:700px){
+    .header{
+        width: 100%;
+        min-height: 100vh;
+        background: url(img/image.png)center/cover no-repeat fixed;
+        text-align: center;  
+        color: whitesmoke;
+        display: flex;
+        flex-direction: column;
+        text-shadow: 2px 4px 3px white;
+    }
+    .one{
+        width: 100%;
+        min-height: 100vh;
+        background: linear-gradient(darkcyan, gray);
+        text-align: center;
+        align-items:center ;  
+        color: black;
+        text-shadow: 2px 4px 3px gray;
+    }
+    .two{
+        width: 100%;
+        min-height: 100vh;
+        background: linear-gradient(orangered, yellow);
+        text-align: center;  
+        align-items: center;
+        color: black;
+    }
+    iframe{
+        width:  80%;
+        height: auto;
+    }
+    .three{
+        width: 100%;
+        min-height: 70vh;
+        background: url(img1.webp)center/cover no-repeat fixed;
+        text-align: center;  
+        align-items: center;
+        color: whitesmoke;
+        display: flex;
+        flex-direction: column;
+    }
+    fieldset{
+        width: 450px;
+        min-height: 100%;
+        background: linear-gradient(purple, skyblue);
+        text-align: center;  
+        align-items: center;
+        color: whitesmoke;
+        display: block;
+        flex-direction: column;
+    }
+     .feedback{
+        width: 100vh;
+        min-height: 50vh;
+        background: linear-gradient(purple, skyblue);
+        text-align: center;  
+        align-items: center;
+        color: black;
+        display: block;
+        flex-direction: column;
+    }
+    .contact{
+        width: 100%;
+        min-height: 50vh;
+        background: linear-gradient(black, darkgray);
+        text-align: center;  
+        align-items: center;
+        color: whitesmoke;
+        display: block;
+        flex-direction: column;
+   }
+}
+    
+</style>
+<body>
+    <div class="header">
+    <h1>WELCOME TO RASIKA'S CAKE SHOP</h1>
+    </div>
+    <div class="heading">
+    <a href="#home">Home</a>
+    <a href="#Categories">Categories</a>
+    <a href="#Checklist">Checklist</a>
+    <a href="#feedback">Feedback</a>
+    <a href="#contact us">Contact us</a>
+    </div><br><br>
+    <div class="img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6oqz6SeTnqYpiVxO2SbB6q7On-1LNRQ2bLA&s" alt="cake" class="hover"><br><br><br>
+    <p><b>Welcome!!!</b><br><br><br>
+        <b>To Our's Sweet Delights !</b></p><br>
+</div>
+<hr>
+<section id="home">
+<div class="one">
+    <center>
+        <h1>HOME</h1>
+        <b>Its made with love and the finest ingredients...</b><br><br>
+    <b>We got the perfect treat for you!!!</b><br><br><br><br>
+
+<img src="https://img.buzzfeed.com/thumbnailer-prod-us-east-1/video-api/assets/139253.jpg" width="200px"><br><br>
+            <p>Freshly baked cakes</p>
+            <p>Custom desserts</p>
+            <p>Birthday cakes</p>
+            <p>Wedding cakes</p>
+            <p>Celebration cakes</p>
+        <button type="button"><a href="#home">Home</a></button>
+    </center>
+    </section>
+</div>
+<hr>
+<section id="Categories">
+    <div class="two">
+        <h1>CATEGORIES</h1>
+    <h3>Birthday Cakes</h3>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlQ2Ov6eIpknm-QntpMespAu08DODsoNo-DA&s"/><br><br>
+    <th><b>Description :</b></th><br>
+    <td><p2>make a extra special with our freshly baked beautiful designed cakes made to delight every age</p2></td>  
+    <b><p2>Price : <del>250</del> 200</p2></b><br><br>
+    <button type="button"><a href="#checklist">Order now</a></button><br><br>
+
+    <h3>Wedding and engagement cakes</h3>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBAKG2mFqPInkMS6nnZV9U8CPZqT459dflfA&s" width="200px"/><br><br>
+    <th><b>Description :</b></th><br>
+    <td><p2>celebrate love with our elegant,handcrafted cakes made to sweeten your special moments!!</p2></td>
+    <b><p2>Price : <del>250</del> 200</p2></b><br><br>
+    <button type="button"><a href="#checklist">Order now</a></button><br><br>
+
+    <h3>Desserts</h3>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/uvf3mPTGXVE?si=Qw8xQJmZm0RHvUKi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br><br>
+    <th><b>Description :</b></th><br>
+    <td><p2>celebrate love with our elegant,handcrafted cakes made to sweeten your special moments!!</p2></td>
+    <b><p2>Price : <del>250</del> 200</p2></b><br><br>
+    <button type="button"><a href="#checklist">Order now</a></button><br><br>
+<button type="submit"><a href="#home">Home</a></button>
+</section>
+</div>
+<hr>
+<section id="Checklist">
+    <div class="three">
+        <h1>CHECKLIST</h1><br><br>
+        <h3>Choose The Payment</h3><br><br>
+        <center>
+            <button type="button"><a href="pay.html">Gpay</a></button><br><br>
+            <button type="button"><a href="pay.html">UPI</a></button><br><br>
+            <button type="button"><a href="pay.html">Cash on delivery</a></button><br><br><br>
+        <button type="submit"><a href="#home">Home</a></button>
+        </center>
+        <br><br>
+    </div>
+</section>
+<hr>
+<fieldset>
+<section id="Feedback">
+   <div class="h11">
+     <h1>FEEDBACK</h1>
+   </div>
+    <label for=""><b>NAME :</b></label>
+    <input type="text" value=""><br><br>
+    <label for=""><b>EMAIL :</b></label>
+    <input type="text" placeholder="Enter your mail"><br><br>
+    <label for=""><b>GENDER :</b></label>
+    <input type="radio"><b>Male</b>
+    <input type="radio"><b>Female</b>
+    <input type="radio"><b>Others</b><br><br>
+    <label for=""><b>DATETIME :</b></label>
+    <input type="datetime-local"><br><br>
+    <label for=""><b>NUMBER :</b></label>
+    <input type="text" min="1" max="10"><br><br>
+    <label for=""><b>ADDRESS :</b></label>
+    <input type="text"><br><br>
+    <label for=""><b>FEEDBACK :</b></label>
+    <textarea name="" id="" placeholder="Enter your feedback!"></textarea><br><br><br><br>
+    <button type="submit"><a href="#home">Home</a></button>
+</fieldset>
+</section>
+<hr>
+<div class="contact">
+    <section id="Contactus">
+    <h1>CONTACT US</h1>
+    <h2>Contact</h2>
+    <p>+91 8438097899</p>
+    <p>rasikanagarajan@gmail.com</p>
+<button type="submit"><a href="#home">Home</a></button>
+
+</div>
+</section>
+</body>
+</html>

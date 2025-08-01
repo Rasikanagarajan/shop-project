@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rasika's Cake Shop</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #fbc2eb, #a6c1ee);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #333;
+    }
+
+    .bg {
+      width: 100%;
+      padding: 60px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 48px;
+      font-weight: bold;
+      font-style: italic;
+      color: black;
+      text-shadow: 4px 8px 12px grey;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 30px;
+      color: black;
+      text-shadow: 4px 3px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    fieldset {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      padding: 30px 40px;
+      border: 2px solid rgba(255, 255, 255, 0.4);
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      width: 100%;
+      max-width: 400px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    fieldset:hover {
+      transform: translateY(-5px) scale(1.02);
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.5);
+    }
+
+    .login label {
+      font-weight: bold;
+      font-size: 16px;
+      display: block;
+      margin-top: 15px;
+      color: #333;
+    }
+
+    .login input {
+      width: 100%;
+      padding: 12px 20px;
+      margin-top: 5px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      outline: none;
+    }
+
+    .login input:focus {
+      background-color: #e0f7fa;
+      border-color: #00bcd4;
+      box-shadow: 0 0 10px #00bcd4;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .login button {
+      padding: 12px 25px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+      color: #fff;
+    }
+
+    .login button:hover {
+      transform: scale(1.05);
+      background: linear-gradient(to right, #f6d365, #fda085);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    }
+
+    .login button a {
+      text-decoration: none;
+      color: white;
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .login button a:hover {
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg">
+    <h1>RASIKA'S CAKE SHOP</h1>
+    <h2>Login Form</h2>
+    <fieldset>
+      <div class="login">
+        <label for="name"><i>NAME :</i></label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="password"><i>PASSWORD :</i></label>
+        <input type="password" id="password" placeholder="Enter your password">
+
+        <div class="button-group">
+          <button type="button"><a href="shop.html">Enter</a></button>
+          <button type="submit">Cancel</button>
+        </div>
+      </div>
+    </fieldset>
+  </div>
+</body>
+</html>
